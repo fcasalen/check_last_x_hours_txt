@@ -34,9 +34,13 @@ detect-secrets = "^1.5.0"
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+addopts = "--cov --cov-report=term-missing"
 
 [tool.coverage.run]
 source = ["src"]
+
+[tool.coverage.json]
+pretty_print = true
 
 [tool.ruff.lint]
 select = ["I", "F", "E", "W", "C", "N"]

@@ -9,7 +9,7 @@ Just a simple utility to read a datetime from a text file and check if the date 
 
 ## Installation
 ```bash
-pip install git+https://github.com/fcasalen/${project_name}.git
+pip install git+https://github.com/fcasalen/check_last_x_hours_txt.git
 ```
 
 ## Usage Examples
